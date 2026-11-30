@@ -1,23 +1,23 @@
 {
   "schemaVersion": 1,
   "sourceRepository": "fiverocks-dev/tic-tac-toe-9x9",
-  "sourceCommit": "887d93409127d19588742fdfa5223974d4c4037b",
+  "sourceCommit": "5f57aac2493288dac360faf11e4d3fbee0467b34",
   "buildWorkflow": "Private main preview candidate",
-  "buildRunId": "46224195147",
-  "builtAt": "2026-11-29T04:18:24.646Z",
+  "buildRunId": "46443132448",
+  "builtAt": "2026-11-30T14:49:08.063Z",
   "toolchain": "Node v22.23.5, esbuild 0.25.12",
   "files": [
     {
-      "path": "assets/main-5HWKLDGT.js",
-      "sha256": "9972d592508716bf835005a11d58c12e8a028c364389d20dfab7cd3d470d9e56"
+      "path": "assets/main-FB2H72TY.js",
+      "sha256": "ee1a712042bead7fa0f1c4b0a4c1bfba4abe33384a4abbfdc013f30fb3ea0666"
     },
     {
-      "path": "assets/style-36EP3FTL.css",
-      "sha256": "936423972a6e28efede5b685f5c70265af6c10bbb5380650d6536a6fb738f106"
+      "path": "assets/style-C62VTPAC.css",
+      "sha256": "638fe2acfc73b9d8cb3b2fc256ceba0b277311c8010cc2e71e8ac3d22cab0bca"
     },
     {
       "path": "index.html",
-      "sha256": "4473e0275586ff0f206b71441911bdea6d2c327455fe91609c89124852517bbd"
+      "sha256": "471d68fd7cdef9cc70cfdbe063843766195a00805a6540a29ad2bec05190bd4e"
     }
   ]
 }
