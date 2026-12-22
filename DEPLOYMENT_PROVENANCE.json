@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "sourceRepository": "fiverocks-dev/tic-tac-toe-9x9",
-  "sourceCommit": "2c01648ab65567b6938558a8911efdb3d7a089eb",
+  "sourceCommit": "5afa43a6d7dc7957ff43aab52468bd8a476e6a26",
   "buildWorkflow": "Private main preview candidate",
-  "buildRunId": "50197905596",
-  "builtAt": "2026-12-18T01:04:28.971Z",
+  "buildRunId": "51017541949",
+  "builtAt": "2026-12-22T09:04:31.803Z",
   "toolchain": "Node v22.23.5, esbuild 0.25.12",
   "fonts": {
     "upstreamCommit": "731277002495d04cd9790f1ae3eddd88ec55a887",
@@ -17,9 +17,9 @@
         "sourceSize": 2049096,
         "licenseBlob": "6843f31878c9945e1e71e1baa275546b4eefead8",
         "licenseSha256": "cee9892f9f0cc8fe882c9e9537ee6a89621d86ee7ceaf70b02e2b2b1c25c061a",
-        "sha256": "b65ca5a7a7bd9cb30ae6cb40d4d47a89592b07baf74226a4478f518069bcc531",
-        "size": 52236,
-        "requiredGlyphs": 205
+        "sha256": "9386ce7786e4f84d2bf634e32a696f8a1462154c5134c3b6697c4becd0029f33",
+        "size": 52428,
+        "requiredGlyphs": 208
       },
       {
         "family": "FRG UI Thai",
@@ -29,9 +29,9 @@
         "sourceSize": 218652,
         "licenseBlob": "7fa8dcb08ce4d2667b683ac4a8e79166e44e5277",
         "licenseSha256": "2e98fd23a52d253db8612cd5942c8f2ff4111b21d2367050fdca91d8ccc374a0",
-        "sha256": "96428cc5b9b3998259aaca4f79054ade9f86b6d058add8ebb73d731983c4b196",
-        "size": 16472,
-        "requiredGlyphs": 49
+        "sha256": "479a70196d7fec1f48d36c0def00a3db4bc5d1b8c2449d79bbf923982e4f1ebc",
+        "size": 16784,
+        "requiredGlyphs": 50
       },
       {
         "family": "FRG UI KR",
@@ -41,9 +41,9 @@
         "sourceSize": 10414588,
         "licenseBlob": "1c9f43281b8f216c5461fe9ac729afbade7724e4",
         "licenseSha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9",
-        "sha256": "5ac266e152affa270be70059c224f9f8a27c0c6036e253c7a50369433d8300fa",
-        "size": 19104,
-        "requiredGlyphs": 122
+        "sha256": "98d474a0e6ab4239cc433c27b43f11e04301237befcd68efad48545223efbbbb",
+        "size": 20768,
+        "requiredGlyphs": 136
       },
       {
         "family": "FRG UI JP",
@@ -53,9 +53,9 @@
         "sourceSize": 9589900,
         "licenseBlob": "1c9f43281b8f216c5461fe9ac729afbade7724e4",
         "licenseSha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9",
-        "sha256": "349f33b588bd77d927f1b036d0f1f05f1781833f1ba2c65da05e505c7a6a7601",
-        "size": 64868,
-        "requiredGlyphs": 133
+        "sha256": "408043ff8698641ce02d070ae7706a09d3e10043e9b00e24cf442484f4d93370",
+        "size": 67888,
+        "requiredGlyphs": 139
       },
       {
         "family": "FRG UI SC",
@@ -65,9 +65,9 @@
         "sourceSize": 17772300,
         "licenseBlob": "1c9f43281b8f216c5461fe9ac729afbade7724e4",
         "licenseSha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9",
-        "sha256": "df8b6618c141b4f7aa7e34ec4ed93677a520f1aee3b040df2d46c81db2e219a4",
-        "size": 31752,
-        "requiredGlyphs": 110
+        "sha256": "c28785f2dd46f2f60077a19096cd54e3ac595da1d39466c622e40df543dfc3d7",
+        "size": 35428,
+        "requiredGlyphs": 123
       },
       {
         "family": "FRG UI TC",
@@ -77,26 +77,26 @@
         "sourceSize": 11941968,
         "licenseBlob": "1c9f43281b8f216c5461fe9ac729afbade7724e4",
         "licenseSha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9",
-        "sha256": "aa2b5a21065e7660beda05f629848850cd1a2e996abfac27b40d660f7e94876e",
-        "size": 38204,
-        "requiredGlyphs": 109
+        "sha256": "477a65c7d0ffa455bfc8676dc000c857d55416a2dc76b88d0682fae23fb7e7ab",
+        "size": 41200,
+        "requiredGlyphs": 119
       }
     ]
   },
   "files": [
     {
-      "path": "assets/main-FEBQ7TZK.js",
-      "sha256": "4274a66abb66ad628d578a544492f9df1a42e86917a20fdbe0711505ceb0ef3f"
+      "path": "assets/main-XNVSG7OF.js",
+      "sha256": "9fc60e78761cb006487344106adf6cefb2d02d7bcdd9dbb0fc0f4891b64fcea4"
     },
     {
-      "path": "assets/style-TOCB4JDL.css",
-      "sha256": "e98070d820dbf838de7eef2c1a5e23b30ca1515e4cdaabcc709e30d5063d0674"
+      "path": "assets/style-4DDBM2DG.css",
+      "sha256": "5247719fb60eae55cfae31ed5b736b9ab1e3d58cc0d3bd89355bf2d1448a29f8"
     },
     {
       "path": "index.html",
-      "sha256": "1aba15ff86b9660f0dfef75ac1d0f652ee76a9e099f7a61e08aef918baa9ce3e"
+      "sha256": "cf56b5c146df399a16b482e3d1f1f826af965221787e47c6f6cc5b288ad01861"
     }
   ],
-  "releaseVersion": "v0.1.0",
-  "releaseRequestCommentId": "7853882788"
+  "releaseVersion": "v0.1.1",
+  "releaseRequestCommentId": "7945632421"
 }
