@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "sourceRepository": "fiverocks-dev/tic-tac-toe-9x9",
-  "sourceCommit": "5afa43a6d7dc7957ff43aab52468bd8a476e6a26",
+  "sourceCommit": "30d7be138ace8a00e222e1d95cf0cf0669dcb6ec",
   "buildWorkflow": "Private main preview candidate",
-  "buildRunId": "51017541949",
-  "builtAt": "2026-12-22T09:04:31.803Z",
+  "buildRunId": "51308684814",
+  "builtAt": "2026-12-23T10:24:26.063Z",
   "toolchain": "Node v22.23.5, esbuild 0.25.12",
   "fonts": {
     "upstreamCommit": "731277002495d04cd9790f1ae3eddd88ec55a887",
@@ -94,9 +94,13 @@
     },
     {
       "path": "index.html",
-      "sha256": "cf56b5c146df399a16b482e3d1f1f826af965221787e47c6f6cc5b288ad01861"
+      "sha256": "4e075726d7d0500c038af2b493146e6c74592ff3f0c6694e86e86e906efb75a2"
+    },
+    {
+      "path": "og-image.jpg",
+      "sha256": "d5aeefe8bf21fb8425928c5a7881f562345f9066bab50adf280a602b78e6f654"
     }
   ],
-  "releaseVersion": "v0.1.1",
-  "releaseRequestCommentId": "7945632421"
+  "releaseVersion": "v0.1.2",
+  "releaseRequestCommentId": "7992242663"
 }
